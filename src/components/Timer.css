@@ -1,0 +1,25 @@
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.timer-label {
+  font-size: 0.9em;
+  color: #636e72;
+  font-weight: 600;
+}
+
+.timer-circle {
+  position: relative;
+}
+
+.timer-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5em;
+  font-weight: 700;
+}
